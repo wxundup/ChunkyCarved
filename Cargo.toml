@@ -1,0 +1,24 @@
+[package]
+name = "chunky_carved"
+version = "1.0.0"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "Pre-generate and trim chunks on Pumpkin servers. A port of Chunky."
+repository = "https://github.com/wxundup/ChunkyCarved"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pumpkin-plugin-api-v0_2 = { git = "https://github.com/Pumpkin-MC/Pumpkin", rev = "76ef8ec3fbc70c0f613bfe2ffc6cd88bd226f902" }
+tracing = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+futures = { version = "0.3", default-features = false, features = ["alloc"] }
+png = "0.18"
+wit-bindgen = { version = "0.64", default-features = false, features = ["macros", "async", "inter-task-wakeup", "async-spawn"] }
+
+[profile.release]
+lto = true
+opt-level = "s"
+strip = true
