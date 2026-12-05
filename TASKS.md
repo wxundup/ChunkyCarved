@@ -34,5 +34,5 @@ Goal: port every Chunky feature to a Pumpkin v0.2 Wasm plugin, publish on GitHub
 - [x] README
 - [x] LICENSE: GPL-3.0 (user chose it over MIT because Chunky is GPL-3.0)
 - [x] Icon from the user (`icon.png`)
-- [ ] Public GitHub repo, push
-- [ ] Pumpkin Market listing
+- [x] Public GitHub repo, push: https://github.com/wxundup/ChunkyCarved
+- [x] Pumpkin Market listing: https://market.pumpkinmc.org/plugin/LoYMvnq9-chunkycarved (v1.0.0, submitted, under staff review)

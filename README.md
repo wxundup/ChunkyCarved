@@ -16,7 +16,7 @@ ChunkyCarved pre-generates and trims chunks on [Pumpkin](https://github.com/Pump
 
 ## Install
 
-1. Copy `chunky_carved.wasm` into the server's `plugins/` folder.
+1. Download `chunky_carved.wasm` from the [Pumpkin Market](https://market.pumpkinmc.org/plugin/LoYMvnq9-chunkycarved) (or `ppm install LoYMvnq9`), or build it, and copy it into the server's `plugins/` folder.
 2. Pre-approve the plugin's permissions in `pumpkin.toml`. Without a console, Pumpkin refuses to load a plugin whose permissions nobody approved:
 
    ```toml
