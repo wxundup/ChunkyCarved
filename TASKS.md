@@ -27,7 +27,8 @@ Goal: port every Chunky feature to a Pumpkin v0.2 Wasm plugin, publish on GitHub
 ## Verification
 - [x] Unit tests ported from Chunky (TotalTest, BoundaryTest, ConstructorTest, ShapeTest, RegionCacheTest, Hilbert table)
 - [x] Runtime test on a Pumpkin server built with `plugin-v0_2` (console commands, generation, pause/continue/cancel, restart, trim, debug map, languages, IPC)
-- [ ] Runtime test with a connected player (owner messages, player pause, center/world from player, tab completion, non-op permissions): no client available
+- [x] Runtime test with a connected player, using a stdin-driven mode added to Pumpkin's headless client bot: owner start/finish messages, player pause and continue, center/world from the player, tab completion (subcommands, shapes, patterns, worlds, trim inside/outside and filters), non-op and level 1 denied, level 2 allowed. `chunky.chunky` can't be granted on Pumpkin, which has no per-player permission grants.
+- [x] Paused `world` scan resumes as `world` and scans again (server test); scans yield every 16 regions so commands answer during them
 - [x] Sol review, code review (fixes applied; upstream-faithful findings left as Chunky behaves)
 
 ## Release

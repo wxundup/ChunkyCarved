@@ -524,6 +524,11 @@ pub fn report_regions(world: &str, finished: usize, total: usize, update_time: &
 
 /// Which of a region's chunks are on disk, indexed `x + z * 32` within the region.
 pub async fn generated_in_region(world: &World, region_x: i32, region_z: i32) -> Vec<bool> {
+    static CALLS: std::sync::atomic::AtomicU32 = std::sync::atomic::AtomicU32::new(0);
+    // Host chunk checks finish without suspending; yield every 16 regions so commands answer during scans.
+    if CALLS.fetch_add(1, std::sync::atomic::Ordering::Relaxed) % 16 == 15 {
+        crate::sleep::sleep_nanos(1).await;
+    }
     let mut generated = vec![false; 1024];
     let mut probes = FuturesUnordered::new();
     let mut next = 0;
