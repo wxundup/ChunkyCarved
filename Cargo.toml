@@ -10,7 +10,7 @@ repository = "https://github.com/wxundup/ChunkyCarved"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-pumpkin-plugin-api-v0_2 = { git = "https://github.com/Pumpkin-MC/Pumpkin", rev = "76ef8ec3fbc70c0f613bfe2ffc6cd88bd226f902" }
+pumpkin-plugin-api-v0_2 = { git = "https://github.com/wxundup/Pumpkin", rev = "3a28fa8dbdbc385ddad91bbf01ff70ab75f4d2ec" }
 tracing = "0.1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
